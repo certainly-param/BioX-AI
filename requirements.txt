@@ -1,0 +1,9 @@
+hydra-core
+torch 
+torchvision 
+torchaudio
+tqdm
+pandas
+datasets
+transformers
+tensorboard

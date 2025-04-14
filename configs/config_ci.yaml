@@ -1,0 +1,9 @@
+paths:
+  hf_cache_dir: "/playpen-ssd/ambati/hf_home/"                  # path to the experiments directory
+
+experiment:
+  dataset: "uniref50"
+  name: "causal_inference"
+  plm: "esm2"
+
+gpus: [2]                                                       # GPUs to use
