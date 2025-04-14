@@ -133,8 +133,10 @@ def main(cfg: DictConfig) -> None:
     print(f"Selected {np.sum(causal_feature_mask)} causal features out of {embedding_dim}.")
 
     # Evaluate downstream classifiers.
-    # Correct indexing: use causal_feature_mask to slice the embeddings along the feature axis.
+    # full features
     acc_full = classifier(embeddings, y)
+
+    # causal features
     acc_causal = classifier(embeddings[:, causal_feature_mask], y)
 
     print("Classifier Accuracy (full embeddings):", acc_full)
