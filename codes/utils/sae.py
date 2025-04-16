@@ -9,6 +9,7 @@ import matplotlib.pyplot as plt
 from sklearn.metrics import precision_recall_curve, auc, roc_curve, precision_recall_fscore_support
 from tqdm import tqdm
 
+#implementation borrowed: https://github.com/bartbussmann/matryoshka_sae/blob/main/sae.py
 class BaseAutoencoder(nn.Module):
     """Base class for autoencoder models."""
 
@@ -68,6 +69,8 @@ class BaseAutoencoder(nn.Module):
 
     def encode(self, x):
         raise NotImplementedError("Encode method must be implemented by subclasses")
+
+
 class GlobalBatchTopKMatryoshkaSAE(BaseAutoencoder):
     def __init__(self, cfg):
         super().__init__(cfg)
