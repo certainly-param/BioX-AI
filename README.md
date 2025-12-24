@@ -169,7 +169,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 - Matryoshka SAE implementation adapted from [bartbussmann/matryoshka_sae](https://github.com/bartbussmann/matryoshka_sae)
 - Hugging Face for the Transformers library and model hub
-- Contributors and users of this project
 
 ## Contact
 
